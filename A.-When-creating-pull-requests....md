@@ -1,0 +1,1 @@
+Please, when creating a pull request with a new language do not add your language in the readme.md as it will cause issues for other people working on their translations.
